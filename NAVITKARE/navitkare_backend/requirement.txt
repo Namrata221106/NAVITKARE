@@ -1,0 +1,15 @@
+Django and REST Framework
+django
+djangorestframework
+djangorestframework-simplejwt
+
+Image Processing and OCR
+opencv-python
+pytesseract
+numpy
+
+AI/ML Model
+tensorflow
+
+Recommended for PostgreSQL connection (optional, if you switch from SQLite)
+psycopg2-binary
